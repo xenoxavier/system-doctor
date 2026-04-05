@@ -2,11 +2,11 @@
 
 A collection of Claude Code skills for diagnosing and fixing PC/Mac performance issues — covers system cleanup, hardware diagnostics, battery health, RAM analysis, and more.
 
-## What are Claude Skills?
+## How it works
 
-Skills are markdown files that give Claude a set of instructions to follow when triggered by specific keywords or commands. Think of them as custom slash commands with built-in logic, scripts, and step-by-step workflows.
+Each skill is a markdown file that gives Claude a set of instructions to follow when triggered by specific keywords or commands. Think of them as custom slash commands with built-in logic, scripts, and step-by-step workflows.
 
-Each skill lives in its own folder and is triggered by typing `/skill-name` in Claude Code.
+Each skill lives in its own folder and is invoked by typing `/skill-name` in Claude Code.
 
 ---
 
@@ -55,7 +55,7 @@ Cross-platform system cleanup, optimization, and hardware diagnostics.
 ## Structure
 
 ```
-claude-skills/
+system-doctor/
 └── tune/
     └── SKILL.md       ← skill instructions + embedded scripts
 ```
