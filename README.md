@@ -39,6 +39,70 @@ Cross-platform system cleanup, optimization, and hardware diagnostics.
 
 ---
 
+### [`/driver-report`](./driver-report/SKILL.md) — Full Driver Health Report
+
+Comprehensive driver diagnosis in one pass — GPU, problem devices, outdated drivers, update advice. Report saved to Desktop.
+
+**Triggers:** `/driver-report`, `check all my drivers`, `driver health`, `driver diagnosis`
+
+---
+
+### [`/driver-audit`](./driver-audit/SKILL.md) — Driver Audit
+
+List all installed drivers with version, date, and manufacturer. Flags anything older than 1 year.
+
+**Triggers:** `/driver-audit`, `show my drivers`, `list drivers`, `check driver versions`
+
+---
+
+### [`/driver-issues`](./driver-issues/SKILL.md) — Driver Issue Scanner
+
+Scan Device Manager for broken, missing, or conflicting drivers with error code explanations and fix instructions.
+
+**Triggers:** `/driver-issues`, `driver problem`, `device not working`, `yellow exclamation`, `driver error`
+
+---
+
+### [`/driver-update`](./driver-update/SKILL.md) — Driver Update Checker
+
+Check which drivers have updates available. Detects GPU brand and gives direct download instructions.
+
+**Triggers:** `/driver-update`, `update drivers`, `check for driver updates`, `drivers out of date`
+
+---
+
+### [`/driver-gpu`](./driver-gpu/SKILL.md) — GPU Driver Checker
+
+Dedicated GPU driver check — detects NVIDIA/AMD/Intel, shows driver age, gives brand-specific update steps.
+
+**Triggers:** `/driver-gpu`, `GPU driver`, `graphics driver`, `NVIDIA driver`, `AMD driver`, `update GPU`
+
+---
+
+### [`/driver-backup`](./driver-backup/SKILL.md) — Driver Backup
+
+Export all current drivers to a dated folder on the Desktop before making changes.
+
+**Triggers:** `/driver-backup`, `backup drivers`, `save drivers`, `export drivers`, `backup before update`
+
+---
+
+### [`/driver-rollback`](./driver-rollback/SKILL.md) — Driver Rollback
+
+Roll back a recently updated driver to its previous version. Lists recent driver changes and guides rollback.
+
+**Triggers:** `/driver-rollback`, `rollback driver`, `undo driver update`, `driver broke after update`
+
+---
+
+### [`/driver-clean`](./driver-clean/SKILL.md) — Driver Cleaner
+
+Remove old, duplicate, and unused driver packages from the Windows Driver Store to free disk space.
+
+**Triggers:** `/driver-clean`, `clean drivers`, `remove old drivers`, `driver cleanup`, `free space from drivers`
+
+---
+
 ## How to Install
 
 1. Copy a skill folder (e.g. `tune/`) into your Claude skills directory:
@@ -56,8 +120,24 @@ Cross-platform system cleanup, optimization, and hardware diagnostics.
 
 ```
 system-doctor/
-└── tune/
-    └── SKILL.md       ← skill instructions + embedded scripts
+├── tune/
+│   └── SKILL.md
+├── driver-report/
+│   └── SKILL.md
+├── driver-audit/
+│   └── SKILL.md
+├── driver-issues/
+│   └── SKILL.md
+├── driver-update/
+│   └── SKILL.md
+├── driver-gpu/
+│   └── SKILL.md
+├── driver-backup/
+│   └── SKILL.md
+├── driver-rollback/
+│   └── SKILL.md
+└── driver-clean/
+    └── SKILL.md
 ```
 
 Each skill follows this format:
