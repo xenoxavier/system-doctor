@@ -1,6 +1,6 @@
-# claude-skills
+# system-doctor
 
-A collection of custom skills for [Claude Code](https://claude.ai/code) — reusable, invokable workflows that extend Claude with specialized capabilities.
+A collection of Claude Code skills for diagnosing and fixing PC/Mac performance issues — covers system cleanup, hardware diagnostics, battery health, RAM analysis, and more.
 
 ## What are Claude Skills?
 
